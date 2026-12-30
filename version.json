@@ -1,6 +1,6 @@
 {
- "version": "6",
- "datei": "Fotosync-6.apk",
- "sha256": "135b1d6400b212ed7b59b841f8e4737a199f5dd82ebd2cf089ea7394f6928ef4",
- "neu": "Die Fotos werden wieder angezeigt. Die Zahl an der Symbolleiste ist nicht mehr abgeschnitten."
+ "version": "8",
+ "datei": "Fotosync-8.apk",
+ "sha256": "49aae5b8cecf210e5264b0c694dad54820c5977bcc77842cada2642bbbace7e0",
+ "neu": "Schmaler Schieber: Er reagiert nur noch ganz rechts am Rand und nur am Griff. Fotos in der rechten Spalte lassen sich normal schieben."
 }
