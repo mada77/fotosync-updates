@@ -1,6 +1,6 @@
 {
- "version": "8",
- "datei": "Fotosync-8.apk",
- "sha256": "49aae5b8cecf210e5264b0c694dad54820c5977bcc77842cada2642bbbace7e0",
- "neu": "Schmaler Schieber: Er reagiert nur noch ganz rechts am Rand und nur am Griff. Fotos in der rechten Spalte lassen sich normal schieben."
+ "version": "9",
+ "datei": "Fotosync-9.apk",
+ "sha256": "e5821715bbbd45d7f42268b7ab83626098ec958eedc865d061114d6a60344657",
+ "neu": "Der Griff am rechten Rand ist jetzt orange mit weißem Rand und damit auf jedem Foto gut zu sehen."
 }
